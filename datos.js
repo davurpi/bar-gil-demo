@@ -1,16 +1,20 @@
 // TODO LO QUE CAMBIA DE UN LOCAL A OTRO ESTÁ AQUÍ.
 window.LOCAL = {
-  // true = propuesta para el dueño (no envía pedidos de verdad).
-  // Ponlo en false SOLO cuando el dueño confirme precios, teléfono y fotos.
+  // true = propuesta para el dueño: muestra el aviso de "propuesta" y no se indexa en Google.
+  // Ponlo en false cuando el dueño apruebe la web.
   demo: true,
+  // true = los pedidos llegan de verdad al WhatsApp del bar. Mientras demo sea true, el mensaje
+  // empieza con "PEDIDO DE PRUEBA" para que el bar sepa que es la demo.
+  pedidosReales: true,
 
   direccion: "Avinguda del Baix Penedès, 85",
   cp: "43700",
   ciudad: "El Vendrell",
 
-  // Google Maps (15-12-2026). Su Facebook y sus carteles dan 651 90 62 98: CONFIRMAR.
-  telefono: "614 02 33 73",
-  whatsapp: "34614023373",
+  // 651 90 62 98: el de su Facebook y el de sus carteles de encargos (con el icono de WhatsApp).
+  // Google muestra otro (614 02 33 73) y el CIT otro (977 664 450): se pregunta al dueño.
+  telefono: "651 90 62 98",
+  whatsapp: "34651906298",
 
   facebook: "https://www.facebook.com/barGilvendrell/",
   nota: "4,4",
@@ -35,7 +39,7 @@ window.LOCAL = {
       ["Pechuga de pollo con patatas y ensalada","Pit de pollastre amb patates i amanida",8.5],
       ["Sepia con patatas y ensalada","Sípia amb patates i amanida",13],
       ["Cordero con patatas y ensalada","Xai amb patates i amanida",13],
-      ["Chuletón con patatas y ensalada","Mitjana amb patates i amanida",13],
+      ["Chuletón con patatas y ensalada","Xuletó amb patates i amanida",13],
       ["Lacón con huevo","Lacón amb ou",8.5],
       ["Albóndigas con salsa","Mandonguilles amb salsa",8.5],
       ["Mar y montaña (jamón + chipirones)","Mar i muntanya (pernil + xipirons)",10.5]

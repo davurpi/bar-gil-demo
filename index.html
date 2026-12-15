@@ -227,8 +227,8 @@ dialog button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-
 </div>
 <dialog id="visor"><button aria-label="Cerrar">×</button><img alt=""></dialog>
 
-<script src="datos.js?v=4"></script>
-<script src="creditos.js?v=4"></script>
+<script src="datos.js?v=5"></script>
+<script src="creditos.js?v=5"></script>
 <script>
 const L = window.LOCAL, $ = id => document.getElementById(id), todos = s => document.querySelectorAll(s);
 let idioma = "es", grupo = 0;
@@ -237,7 +237,7 @@ const DIAS = {es:["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","S�
 const t = (es, ca) => idioma === "es" ? es : ca;
 const euros = n => n.toFixed(2).replace(".", ",") + " €";
 const i = () => idioma === "es" ? 0 : 1;
-const wa = texto => `https://wa.me/${L.demo ? "" : L.whatsapp}?text=${encodeURIComponent(texto)}`;
+const wa = texto => `https://wa.me/${L.pedidosReales ? L.whatsapp : ""}?text=${encodeURIComponent((L.demo ? t("(PEDIDO DE PRUEBA desde la web de muestra, no lo preparéis)", "(COMANDA DE PROVA des del web de mostra, no la prepareu)") + "\n" : "") + texto)}`;
 
 function articulo(clave) {
   const [g, p, s] = clave.split("-").map(Number), plato = L.carta[g].platos[p];
